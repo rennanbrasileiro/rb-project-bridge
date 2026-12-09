@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "rennanbrasileiro/rb-project-bridge",
+  "library": {
+    "repository": "rennanbrasileiro/rb-hub-ai-source-library",
+    "commit": "c59d5430015678920e2bc3ad5c45f091d0751c4d"
+  },
+  "architecture": "Electron e Node.js",
+  "assets": [
+    {
+      "id": "zod",
+      "purpose": "Validar payloads e contratos do bridge com dados sintéticos",
+      "mode": "candidate",
+      "repo": "colinhacks/zod",
+      "sha": "2554b70c3d4a80273381e61d527d820720626440",
+      "license": "MIT"
+    }
+  ]
+}
